@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miles Bethel | CV & Portfolio</title>
+    <!-- Tailwind CSS for modern, fast styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        physicsDark: '#0B0F19',
+                        physicsCyan: '#00F2FE',
+                        physicsBlue: '#4FACFE',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for animations and glowing accents */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.9s cubic-bezier(0.21, 1.02, 0.43, 1.01);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glow-effect:hover {
+            box-shadow: 0 0 20px rgba(0, 242, 254, 0.35);
+        }
+    </style>
+</head>
+<body class="bg-physicsDark text-slate-100 font-sans antialiased selection:bg-physicsCyan selection:text-physicsDark">
+
+    <!-- Ambient Glowing Background Decals -->
+    <div class="fixed top-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-physicsBlue/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="fixed bottom-[-10%] right-[-10%] w-[50vw] h-[50vw] bg-physicsCyan/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <!-- Header / Hero Section -->
+    <header class="min-h-screen flex flex-col justify-center items-center px-6 relative text-center border-b border-slate-800/50">
+        <div class="space-y-4 max-w-4xl animate-fade-in">
+            <div class="inline-block px-3 py-1 bg-physicsCyan/10 border border-physicsCyan/30 rounded-full text-physicsCyan text-xs tracking-widest uppercase font-mono mb-2">
+                Physics & Computational Science Portfolio
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">
+                Miles Bethel
+            </h1>
+            <!-- Dynamic Subtitle -->
+            <p class="text-xl md:text-2xl text-slate-400 font-mono h-8">
+                <span id="typewriter" class="text-physicsCyan"></span><span class="animate-ping">|</span>
+            </p>
+            <p class="text-slate-400 max-w-2xl mx-auto text-base md:text-lg leading-relaxed pt-4">
+                Senior Physics undergraduate specializing in computational physics, applied experimental design, and operational leadership. Spanning the full cycle of experimental design from simulation to precision fabrication.
+            </p>
+            
+            <!-- Contact Badges -->
+            <div class="flex flex-wrap justify-center gap-3 pt-6 font-mono text-xs text-slate-300">
+                <a href="mailto:miles.d.bethel@gmail.com" class="px-4 py-2 bg-slate-900/80 border border-slate-800 rounded-lg hover:border-physicsCyan transition duration-300">📧 miles.d.bethel@gmail.com</a>
+                <span class="px-4 py-2 bg-slate-900/80 border border-slate-800 rounded-lg">📍 Rexburg, ID</span>
+                <a href="https://linkedin.com/in/milesbethel" target="_blank" class="px-4 py-2 bg-slate-900/80 border border-slate-800 rounded-lg hover:border-physicsCyan transition duration-300">🔗 LinkedIn: milesbethel</a>
+                <a href="https://github.com/m-bethel" target="_blank" class="px-4 py-2 bg-slate-900/80 border border-slate-800 rounded-lg hover:border-physicsCyan transition duration-300">💻 GitHub: m-bethel</a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-slate-500">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-5xl mx-auto px-6 py-20 space-y-32">
+
+        <!-- Experience Section -->
+        <section class="reveal space-y-8">
+            <div class="flex items-center space-x-4">
+                <h2 class="text-3xl font-bold tracking-tight text-white font-mono"><span class="text-physicsCyan">01.</span> Research & Experience</h2>
+                <div class="h-[1px] bg-slate-800 flex-grow"></div>
+            </div>
+            
+            <div class="border-left-2 border-slate-800 space-y-12 pl-4 border-l-2 border-slate-800/60">
+                <!-- Role 1 -->
+                <div class="relative group">
+                    <div class="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-physicsCyan group-hover:scale-150 transition duration-300"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
+                        <h3 class="text-xl font-bold text-white">Undergraduate Research Assistant (REU) <span class="text-physicsCyan">@ Black Hills State University / SURF</span></h3>
+                        <span class="text-sm font-mono text-slate-400">May 2026 — Present | Lead, SD</span>
+                    </div>
+                    <ul class="list-disc list-inside text-slate-400 space-y-1 text-sm md:text-base">
+                        <li>Conducting underground low-background physics research utilizing High-Purity Germanium (HPGe) detectors at the Black Hills Underground Campus (BHUC).</li>
+                        <li>Developing specialized data analysis computer code to process experimental datasets from the Twins detectors (SL and HJ).</li>
+                        <li>Investigating coincidence counting techniques for low-background radiation optimization.</li>
+                        <li>Maintaining operational understanding of the DUNE and LZ dark matter experiments.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="relative group">
+                    <div class="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-slate-600 group-hover:bg-physicsCyan group-hover:scale-150 transition duration-300"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
+                        <h3 class="text-xl font-bold text-white">Presentation Manager – Semiconductor Team <span class="text-physicsCyan">@ BYU-Idaho</span></h3>
+                        <span class="text-sm font-mono text-slate-400">Sept 2024 — May 2025 | Rexburg, ID</span>
+                    </div>
+                    <ul class="list-disc list-inside text-slate-400 space-y-1 text-sm md:text-base">
+                        <li>Coordinated a 6-member team manufacturing semiconductors, driving group prioritization and project accountability.</li>
+                        <li>Investigated thermal oxide layer formation on silicon wafers to optimize thin-film properties.</li>
+                        <li>Constructed a custom ellipsometer to characterize dielectric thin-film properties, measuring thickness and doping profiles.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="relative group">
+                    <div class="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-slate-600 group-hover:bg-physicsCyan group-hover:scale-150 transition duration-300"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
+                        <h3 class="text-xl font-bold text-white">Teaching Assistant & Physics Tutor <span class="text-physicsCyan">@ BYU-Idaho</span></h3>
+                        <span class="text-sm font-mono text-slate-400">Jan 2023 — Present | Rexburg, ID</span>
+                    </div>
+                    <ul class="list-disc list-inside text-slate-400 space-y-1 text-sm md:text-base">
+                        <li>Guided students through foundational laboratory elements, including uncertainty mapping, fluid dynamics, and thermodynamics.</li>
+                        <li>Diagnosed conceptual gaps and adapted tutoring styles to fit distinct learning vectors.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="reveal space-y-8">
+            <div class="flex items-center space-x-4">
+                <h2 class="text-3xl font-bold tracking-tight text-white font-mono"><span class="text-physicsCyan">02.</span> Notable Projects</h2>
+                <div class="h-[1px] bg-slate-800 flex-grow"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Project 1 -->
+                <div class="bg-slate-900/40 border border-slate-800/80 p-6 rounded-xl glow-effect transition-all duration-300 flex flex-col justify-between backdrop-blur-sm">
+                    <div class="space-y-4">
+                        <div class="text-physicsCyan font-mono text-xs">Advanced Physics Lab</div>
+                        <h3 class="text-xl font-bold text-white">Positron Mass via Magnetic Deflection</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Designed and assembled an apparatus using a parallel-plate velocity selector (~1 kV, 1 mm gap) acting as a Wien filter to isolate ~200 keV positrons from a <sup>22</sup>Na source. Tracked beam deflection via Helmholtz coil fields (4.48 mT) using a Radiacode detector. Derived experimental mass of (8.6 ± 0.6) × 10<sup>-31</sup> kg.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 text-xs font-mono text-slate-500">
+                        <span>Python</span><span>Mathematica</span><span>Experimental Design</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-slate-900/40 border border-slate-800/80 p-6 rounded-xl glow-effect transition-all duration-300 flex flex-col justify-between backdrop-blur-sm">
+                    <div class="space-y-4">
+                        <div class="text-physicsCyan font-mono text-xs">Numerical Modeling Physics</div>
+                        <h3 class="text-xl font-bold text-white">CFD: Von Kármán Vortex Shedding</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Developed a standalone fluid dynamics numerical solver in C++ to model a 2D wind tunnel using incompressible Navier-Stokes equations. Configured pressure-velocity coupling via Finite Difference and explicit Euler schemes (100 < Re < 400). Optimized via flat-mapping 1D vectors and OpenMP multi-threading.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 text-xs font-mono text-slate-500">
+                        <span>C++</span><span>OpenMP</span><span>Finite Difference</span><span>Data Streaming</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-slate-900/40 border border-slate-800/80 p-6 rounded-xl glow-effect transition-all duration-300 flex flex-col justify-between backdrop-blur-sm">
+                    <div class="space-y-4">
+                        <div class="text-physicsCyan font-mono text-xs">Hardware Prototype</div>
+                        <h3 class="text-xl font-bold text-white">High-Field Electromagnet Fabrication</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Designed, simulated, and wound a functional custom-built electromagnet capable of outputting a stable, verifiable magnetic field exceeding 1 Tesla.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 text-xs font-mono text-slate-500">
+                        <span>SolidWorks</span><span>Electromagnetism</span><span>Hardware Testing</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-slate-900/40 border border-slate-800/80 p-6 rounded-xl glow-effect transition-all duration-300 flex flex-col justify-between backdrop-blur-sm">
+                    <div class="space-y-4">
+                        <div class="text-physicsCyan font-mono text-xs">Microcontroller Architecture</div>
+                        <h3 class="text-xl font-bold text-white">Arduino Analog-to-Digital Thermostat</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Programmed an Arduino processing board to function as an active room climate thermostat. Built physical component enclosures using CAD models and additive manufacturing.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 text-xs font-mono text-slate-500">
+                        <span>Arduino / C++</span><span>3D Printing</span><span>CAD Integration</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Grid -->
+        <section class="reveal space-y-8">
+            <div class="flex items-center space-x-4">
+                <h2 class="text-3xl font-bold tracking-tight text-white font-mono"><span class="text-physicsCyan">03.</span> Technical Toolkit</h2>
+                <div class="h-[1px] bg-slate-800 flex-grow"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-sm font-mono">
+                <div class="bg-slate-900/60 p-4 border border-slate-800 rounded-lg">
+                    <div class="text-physicsCyan font-bold mb-2 text-xs uppercase tracking-wider">// Computational</div>
+                    <div class="text-slate-300 space-y-1">
+                        <div>Python (NumPy/SciPy)</div>
+                        <div>C++ / C#</div>
+                        <div>ROOT / Mathematica</div>
+                        <div>Git / Linux Bash</div>
+                    </div>
+                </div>
+                <div class="bg-slate-900/60 p-4 border border-slate-800 rounded-lg">
+                    <div class="text-physicsCyan font-bold mb-2 text-xs uppercase tracking-wider">// Engineering & CAD</div>
+                    <div class="text-slate-300 space-y-1">
+                        <div>SolidWorks (CSWP Associate/Professional - Sheet Metal)</div>
+                        <div>MIG/Stick Welding</div>
+                    </div>
+                </div>
+                <div class="bg-slate-900/60 p-4 border border-slate-800 rounded-lg">
+                    <div class="text-physicsCyan font-bold mb-2 text-xs uppercase tracking-wider">// Lab Methods</div>
+                    <div class="text-slate-300 space-y-1">
+                        <div>Semiconductor Fab</div>
+                        <div>Thin-film Mapping</div>
+                        <div>Ellipsometry Execution</div>
+                        <div>Cryogenic Systems</div>
+                    </div>
+                </div>
+                <div class="bg-slate-900/60 p-4 border border-slate-800 rounded-lg">
+                    <div class="text-physicsCyan font-bold mb-2 text-xs uppercase tracking-wider">// Operations</div>
+                    <div class="text-slate-300 space-y-1">
+                        <div>FEMA Incident Command (ICS 100, 200, 700, 800)</div>
+                        <div>Operational Safety</div>
+                        <div>Logistics Management</div>
+                        <div>Technical Presentations</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications -->
+        <section class="reveal space-y-8">
+            <div class="flex items-center space-x-4">
+                <h2 class="text-3xl font-bold tracking-tight text-white font-mono"><span class="text-physicsCyan">04.</span> Education & Accreditations</h2>
+                <div class="h-[1px] bg-slate-800 flex-grow"></div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-slate-900/20 p-6 border border-slate-800/60 rounded-xl">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-white">Brigham Young University - Idaho</h4>
+                            <p class="text-sm text-physicsCyan">B.S. Physics, Concentration in Computational Science</p>
+                        </div>
+                        <span class="text-sm font-mono text-slate-400 mt-2 sm:mt-0">Dec. 2026</span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed font-mono">
+                        <strong class="text-slate-200">Core Coursework:</strong> Numerical Modeling, Quantum Mechanics, Thermal/Statistical Physics, Classical Mechanics, Nuclear and Particle Physics, Computer Science, Parametric CAD.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900/20 p-6 border border-slate-800/60 rounded-xl">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center">
+                        <div>
+                            <h4 class="text-lg font-bold text-white">Cascadia Technical Academy</h4>
+                            <p class="text-sm text-physicsCyan">Fire Science Technical Program (Student Battalion Chief)</p>
+                        </div>
+                        <span class="text-sm font-mono text-slate-400 mt-2 sm:mt-0">2016 - 2018</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Simple Modern Footer -->
+    <footer class="border-t border-slate-900 bg-black/20 text-center py-8 text-xs text-slate-600 font-mono">
+        &copy; 2026 Miles Bethel. Engineered via HTML5, Tailwind CSS, & JS Animations.
+    </footer>
+
+    <!-- Interactive Animation Engine Script -->
+    <script>
+        // 1. Typewriter Animation Script
+        const terms = [
+            "Computational Physicist.",
+            "Hardware Prototyper.",
+            "Experimental Designer.",
+            "Operational Leader."
+        ];
+        let termIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const targetElement = document.getElementById("typewriter");
+
+        function type() {
+            const currentTerm = terms[termIndex];
+            if (isDeleting) {
+                targetElement.textContent = currentTerm.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                targetElement.textContent = currentTerm.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 40 : 80;
+
+            if (!isDeleting && charIndex === currentTerm.length) {
+                typeSpeed = 1800; // Hold full word
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                termIndex = (termIndex + 1) % terms.length;
+                typeSpeed = 400; // Delay before typing next word
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+        
+        // Start typewriter on window load
+        document.addEventListener("DOMContentLoaded", () => {
+            setTimeout(type, 500);
+        });
+
+        // 2. Scroll Reveal Intersection Observer (Appearing items effect)
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    // Stop observing once triggered to freeze animation state
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>
